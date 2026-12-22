@@ -18,8 +18,8 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
-  actionlint:
-    uses: RubberDuckCrew/.github/.github/workflows/action-actionlint.yml@86b2e49ab26d26776ab90f0e42252b61e74b6d0a # v4.0.0
+  lint-workflows:
+    uses: RubberDuckCrew/.github/.github/workflows/action-lint-workflows.yml@86b2e49ab26d26776ab90f0e42252b61e74b6d0a # v4.0.0
 
   test:
     name: Test
@@ -48,7 +48,7 @@ jobs:
   release:
     name: Release
     if: github.event_name == 'workflow_dispatch'
-    needs: [actionlint, test]
+    needs: [lint-workflows, test]
     uses: Friedinger/release-workflow/.github/workflows/action-release.yml@15c535947c4ead9a7cf593ed048385c4c797496e # v2.0.0
     permissions:
       contents: write
