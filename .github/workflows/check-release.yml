@@ -10,6 +10,9 @@ on:
         description: "The version to release (e.g., 1.2.3 or v1.2.3)."
         required: true
 
+permissions:
+  contents: read
+
 jobs:
   actionlint:
     uses: RubberDuckCrew/.github/.github/workflows/action-actionlint.yml@86b2e49ab26d26776ab90f0e42252b61e74b6d0a # v4.0.0
