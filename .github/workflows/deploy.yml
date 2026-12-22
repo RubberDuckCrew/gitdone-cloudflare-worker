@@ -5,6 +5,14 @@ on:
       - published
   push:
     branches: main
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}
+  queue: max
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
