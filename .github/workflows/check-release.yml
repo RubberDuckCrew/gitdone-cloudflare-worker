@@ -49,7 +49,7 @@ jobs:
     name: Release
     if: github.event_name == 'workflow_dispatch'
     needs: [lint-workflows, test]
-    uses: Friedinger/release-workflow/.github/workflows/action-release.yml@15c535947c4ead9a7cf593ed048385c4c797496e # v2.0.0
+    uses: Friedinger/release-workflow/.github/workflows/action-release.yml@f409ee2b45968f91d5d9e83357338ca3b22278a7 # v2.1.0
     permissions:
       contents: write
     with:
