@@ -49,9 +49,9 @@ Example body:
 
 ```sh
 npm install
-npm run dev
 npm run lint
 npm test
+npm run dev
 ```
 
 For local requests, put `CLIENT_ID` and `CLIENT_SECRET` of a GitHub OAuth app into `.dev.vars`.
